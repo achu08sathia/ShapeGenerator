@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shape Generator</title>
+  <link rel="StyleSheet" href="./style.css">
+</head>
+<body>
+  <h1>Shape Generator</h1>
+
+  <div class="shapeCon">
+    <label><input type="radio" name="shape" value="circle" checked> Circle</label>
+    <label><input type="radio" name="shape" value="square"> Square</label>
+    <label><input type="radio" name="shape" value="rectangle"> Rectangle</label>
+    <br>
+    <input type="number" id="shapeCount" placeholder="Enter the Number">
+    <button id="generateBtn">Let's Go</button>
+  </div>
+
+  <div class="shapes-container" id="shapesContainer"></div>
+
+  <script src="./app.js"></script>
+
+</body>
+</html>
